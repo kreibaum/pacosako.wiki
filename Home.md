@@ -1,6 +1,6 @@
 # Welcome to the pacosako wiki!
 
-Here we no only document the software running [PacoPlay](https://pacoplay.com) but also the game itself.
+Here we not only document the software running [PacoPlay](https://pacoplay.com) but also the game itself.
 
 # Wording in Paco Ŝako aka Glossary
 
