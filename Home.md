@@ -1,0 +1,45 @@
+# Welcome to the pacosako wiki!
+
+Here we no only document the software running [PacoPlay](https://pacoplay.com) but also the game itself.
+
+# Wording in Paco Ŝako aka Glossary
+
+**(Forced) Paco white in xx moves**
+
+(Save) win for/against white in xx moves?!
+
+**Piece, Pieces, Unit, Units**
+
+These are the same as in orthodox chess. I.e. Pawn, Rook, Knight, Bishop, Queen, King.
+
+There are no Fairy pieces in Paco Ŝako.
+
+**Union, Dancing Pair, Hugging Pair**
+
+Two pieces that are united.
+
+*Related concepts:* Create an Union, Release from a Union, Loop / Chain / String(?)
+
+**Promotion Rules:**
+
+Promotion is weird because you can promote in the middle of a chain as well as at the beginning of the move.
+
+You might also unite with the king on the home row which then ends the game before the promotion occurs.
+
+# Openings
+
+**The (queen side/double/tripple) Rai:**
+
+Please Explain!
+
+**The Derks/Regina:**
+
+Please Explain!
+
+**The Swedish knights:**
+
+Please Explain!
+
+**The (queen/double) origami horse:**
+
+I have never heard of this before, what is that?
