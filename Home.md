@@ -6,7 +6,7 @@ Here we not only document the software running [PacoPlay](https://pacoplay.com) 
 
 **(Forced) Paco white in xx moves**
 
-(Save) win for/against white in xx moves?!
+Means that it is a (save) win for white in xx moves. There could be more than one option. Because of loops with 10+ steps it is sometimes verry hard to find the solution, so that a check mate get missed sometimes. 
 
 **Piece, Pieces, Unit, Units**
 
