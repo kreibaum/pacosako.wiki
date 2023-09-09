@@ -42,7 +42,8 @@ Please Explain!
 
 **[[The (queen/double) origami horse|origami horse]]:**
 
-![Origami Horse Opening Screenshot](https://github.com/kreibaum/pacosako/blob/wiki/IMG_20230909_085031.jpg?raw=true)
+![IMG_20230909_091149](https://github.com/kreibaum/pacosako/assets/48726499/ed45beb4-0e46-485f-94ce-ec768e4281a5)
+![IMG_20230909_085031](https://github.com/kreibaum/pacosako/assets/48726499/4f978b12-912e-4ba2-9871-79ef8224954e)
 
 The origami horse allways starts with moving the knight two times:
 
