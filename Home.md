@@ -28,6 +28,10 @@ Promotion is weird because you can promote in the middle of a chain as well as a
 
 You might also unite with the king on the home row which then ends the game before the promotion occurs.
 
+*The rabbit*
+
+A pawn promotion through a loop that moves a pawn over 3 lines, is sometimes called *a rabbit*. 
+
 # Openings
 
 **The (queen side/double/tripple) Rai:**
