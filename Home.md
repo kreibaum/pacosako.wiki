@@ -43,5 +43,13 @@ Please Explain!
 **The (queen/double) origami horse:**
 
 The origami horse allways starts with moving the knight two times:
-Kg1-f3-g5 / Kb1-c3-b5 
+
+Kg1-f3-g5 / Kb1-c3-b5 (queen side) 
+
 After that normaly the king pawn and the bishop and/or queen went out:
+
+Pe2-e4
+
+Bf1-b5 (for a check & pinning the knight) 
+
+Qd1-f3 (+attack f3-f6) 
