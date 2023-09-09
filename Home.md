@@ -32,7 +32,7 @@ You might also unite with the king on the home row which then ends the game befo
 
 Please Explain!
 
-**The Derks/Regina:**
+**The/ Derks Regina:**
 
 Please Explain!
 
