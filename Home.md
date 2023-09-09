@@ -42,4 +42,6 @@ Please Explain!
 
 **The (queen/double) origami horse:**
 
-I have never heard of this before, what is that?
+The origami horse allways starts with moving the knight two times:
+Kg1-f3-g5 / Kb1-c3-b5 
+After that normaly the king pawn and the bishop and/or queen went out:
