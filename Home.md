@@ -56,6 +56,7 @@ Bf1-b5 (for a check & pinning the knight)
 
 Qd1-f3 (+attack f3-f6) 
 
+**[[The origami horse VS the Rai|origami horse]]:**
 ![IMG_20230909_091149](https://github.com/kreibaum/pacosako/assets/48726499/ed45beb4-0e46-485f-94ce-ec768e4281a5)
 
 Against the Rai, the knight steps to the middle to block the rook. 
