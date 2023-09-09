@@ -1,6 +1,6 @@
 # Derks Regina
 
-Called after Derk
+Called after the Paco Sako Played Derk Dekker. 
 
 **Examples for the opening**
 
