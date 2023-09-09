@@ -1,6 +1,6 @@
 # Derks Regina
 
-Called after the Paco Sako Played Derk Dekker. 
+Called after the Paco Sako Player *Derk Dekker* from Netherland. 
 
 **Examples for the opening**
 
