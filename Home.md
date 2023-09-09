@@ -42,7 +42,6 @@ Please Explain!
 
 **[[The (queen/double) origami horse|origami horse]]:**
 
-![IMG_20230909_091149](https://github.com/kreibaum/pacosako/assets/48726499/ed45beb4-0e46-485f-94ce-ec768e4281a5)
 ![IMG_20230909_085031](https://github.com/kreibaum/pacosako/assets/48726499/4f978b12-912e-4ba2-9871-79ef8224954e)
 
 The origami horse allways starts with moving the knight two times:
@@ -56,3 +55,7 @@ Pe2-e4
 Bf1-b5 (for a check & pinning the knight) 
 
 Qd1-f3 (+attack f3-f6) 
+
+![IMG_20230909_091149](https://github.com/kreibaum/pacosako/assets/48726499/ed45beb4-0e46-485f-94ce-ec768e4281a5)
+
+Against the Rai, the knight steps to the middle to block the rook. 
