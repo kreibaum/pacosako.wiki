@@ -40,7 +40,7 @@ Please Explain!
 
 Please Explain!
 
-**The (queen/double) origami horse:**
+**[[The (queen/double) origami horse|origami horse]]:**
 
 The origami horse allways starts with moving the knight two times:
 
