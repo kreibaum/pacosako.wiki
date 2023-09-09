@@ -38,7 +38,7 @@ A pawn promotion through a loop that moves a pawn over 3 lines, is sometimes cal
 
 Please Explain!
 
-**[[The/Derks Regina|opening - derks regina]]:**
+**[[The Derks Regina|opening - derks regina]]:**
 
 Please Explain!
 
