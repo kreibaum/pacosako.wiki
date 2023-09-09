@@ -42,6 +42,8 @@ Please Explain!
 
 **[[The (queen/double) origami horse|origami horse]]:**
 
+![Origami Horse Opening Screenshot](https://github.com/kreibaum/pacosako/blob/wiki/IMG_20230909_085031.jpg?raw=true)
+
 The origami horse allways starts with moving the knight two times:
 
 Kg1-f3-g5 / Kb1-c3-b5 (queen side) 
