@@ -50,18 +50,3 @@ Please Explain!
 ### [[The (queen/double) origami horse|opening - origami horse]]:
 
 ![IMG_20230909_085031](https://github.com/kreibaum/pacosako/assets/48726499/4f978b12-912e-4ba2-9871-79ef8224954e)
-
-The origami horse allways starts with moving the knight two times:
-> Kg1-f3-g5 / Kb1-c3-b5 (queen side) 
-
-After that normaly the king pawn and the bishop and/or queen went out:
-> Pe2-e4
-
-> Bf1-b5 (for a check & pinning the knight) 
-
-> Qd1-f3 (+attack f3-f6) 
-
-### [[The origami horse VS the Rai|opening - origami horse]]:
-![IMG_20230909_091149](https://github.com/kreibaum/pacosako/assets/48726499/ed45beb4-0e46-485f-94ce-ec768e4281a5)
-
-Against the Rai, the knight steps to the middle to block the rook. 
