@@ -12,15 +12,6 @@
 
 > How each chess piece is used in Paco Sako, even more in detail:
 
-**Pawn** - Moves one square forward, but on its first move, it can move two squares forward. It captures diagonally one square forward.
-**Bishop** - Moves any number of squares diagonally.
-**Knight** - Moves in an ‘L-shape,’ two squares in a straight direction, and then one square perpendicular to that.
-**Rook** - Moves any number of squares horizontally or vertically.
-**Queen** - Moves any number of squares diagonally, horizontally, or vertically.
-**King** - Moves one square in any direction.
-
-
-
 ## Pawn (P) 
 ### Moving 
 Can only move forward one square per turn. A pawn cannot move forward if there is a piece in the way. 
