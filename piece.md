@@ -14,6 +14,9 @@ If you or the other player move your pawn to the last row (for white row 8, for 
 > Promotion is weird because you can promote in the middle of a chain as well as at the beginning of the move.
 > You might also unite with the king on the home row which then ends the game before the promotion occurs.
 
+**The [[rabbit]]:**
+> A pawn promotion through a loop that moves a pawn over 3 rows, is sometimes called *a rabbit*. 
+
 ## Bishop (B) 
 
 ## Knight (N) 
