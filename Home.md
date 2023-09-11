@@ -25,18 +25,14 @@ Means that it is a (save) win for white in xx moves. There could be more than on
 
 ## [[Opening]]s
 
-### [[The Rai|opening - rai]]:
+### [[Bass, The|opening - bass]]
 
-Please Explain!
+### [[Derks Regina, The|opening - derks regina]]
 
-### [[The Derks Regina|opening - derks regina]]:
+### [[Origami Horse, The|opening - origami horse]]
 
-Please Explain!
+### [[Ray, The|opening - rai]]
 
-### [[The Swedish knights|opening - swedish knights]]:
+### [[Swedish Knights, The|opening - swedish knights]]
 
-Please Explain!
-
-### [[The origami horse|opening - origami horse]]:
-
-![IMG_20230909_085031](https://github.com/kreibaum/pacosako/assets/48726499/4f978b12-912e-4ba2-9871-79ef8224954e)
+### [[Turtle, The|opening - turtle]]
