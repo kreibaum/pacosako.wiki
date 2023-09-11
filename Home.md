@@ -18,6 +18,9 @@ These are the same and have the same moves as known in orthodox chess:
 
 # Wording in Paco Ŝako aka Glossary
 
+### [[Bass, The|opening - bass]] (opening)
+### [[Derks Regina, The|opening - derks regina]] (opening)
+
 ### [[Opening]]s
 > Following words are all mean different openings. Please klick on the names for more information about them:
 - [[Bass, The|opening - bass]]
@@ -27,9 +30,20 @@ These are the same and have the same moves as known in orthodox chess:
 - [[Swedish Knights, The|opening - swedish knights]]
 - [[Turtle, The|opening - turtle]]
 
+### [[Origami Horse, The|opening - origami horse]] (opening)
+
 ### [[Paco / Forced Paco|Paco]] (white in xx moves) 
 > Means that it is a (save) win for white in xx moves. There could be more than one option.
+
+### [[Piece]]
 
 ### [[Puzzle]]
 > Because of loops with 10+ steps it is sometimes verry hard to find the solution even for 1 move, so that a check mate get missed sometimes in games. Also a forced check mate over more than 2 moves is very rar and hard to find for beginners.
 > You can find many puzzles in the official Paco Sako puzzle book, the Paco Sako discord and on the different Paco Sako social media sites. 
+
+### [[Ray, The|opening - ray]] (opening) 
+### [[Derks Regina, The|opening - derks regina]] (opening)
+### [[Swedish Knights, The|opening - swedish knights]] (opening)
+### [[Turtle, The|opening - turtle]] (opening)
+
+### [[Unit]]
