@@ -4,13 +4,13 @@ Here we not only document the software running [PacoPlay](https://pacoplay.com) 
 
 # Wording in Paco Ŝako aka Glossary
 
-**(Forced) Paco white in xx moves**
-
+### (Forced) Paco white in xx moves
 Means that it is a (save) win for white in xx moves. There could be more than one option.
-*Puzzles*:
+
+**Puzzles**:
 Because of loops with 10+ steps it is sometimes verry hard to find the solution even for 1 move, so that a check mate get missed sometimes in games. Also a forced check mate over more than 2 moves is very rar and hard to find for beginners. 
 
-**Piece, Pieces, Unit, Units**
+###Piece, Pieces, Unit, Units**
 
 These are the same as in orthodox chess. I.e. Pawn, Rook, Knight, Bishop, Queen, King.
 
@@ -32,7 +32,7 @@ You might also unite with the king on the home row which then ends the game befo
 
 A pawn promotion through a loop that moves a pawn over 3 lines, is sometimes called *a rabbit*. 
 
-# Openings
+## Openings
 
 **The (queen side/double/tripple) Rai:**
 
