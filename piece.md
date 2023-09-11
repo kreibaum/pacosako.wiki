@@ -8,12 +8,11 @@ Can only move forward one square per turn. A pawn cannot move forward if there i
 ### Creating / taking over an [[union]]
 A pawn can only unite with/take over other player's piece, when the piece is on an adjacent square, diagonal to the pawn. 
 
-### Promotion rules
-Promotion is weird because you can promote in the middle of a chain as well as at the beginning of the move.
+### Promoting
+If you or the other player move your pawn to the last row (for white row 8, for black row 1), it get *promoted* and you can exchange it for a queen (or an other unit). 
 
-If the other player move your pawn to the last row, it get promoted, too. 
-
-You might also unite with the king on the home row which then ends the game before the promotion occurs.
+> Promotion is weird because you can promote in the middle of a chain as well as at the beginning of the move.
+> You might also unite with the king on the home row which then ends the game before the promotion occurs.
 
 ## Bishop (B) 
 
