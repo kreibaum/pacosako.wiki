@@ -30,12 +30,11 @@ You might also unite with the king on the home row which then ends the game befo
 
 
 > **The [[rabbit]]:**
-
 > A pawn promotion through a loop that moves a pawn over 3 lines, is sometimes called *a rabbit*. 
 
 ## [[Opening]]s
 
-### The (queen side/double/tripple) Rai:
+### [[The Rai|opening - rai]]:
 
 Please Explain!
 
@@ -47,6 +46,6 @@ Please Explain!
 
 Please Explain!
 
-### [[The (queen/double) origami horse|opening - origami horse]]:
+### [[The origami horse|opening - origami horse]]:
 
 ![IMG_20230909_085031](https://github.com/kreibaum/pacosako/assets/48726499/4f978b12-912e-4ba2-9871-79ef8224954e)
