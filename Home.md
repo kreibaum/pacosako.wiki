@@ -3,18 +3,24 @@
 Here we not only document the software running [PacoPlay](https://pacoplay.com) but also the game itself.
 
 ## The five game rules
+> Below is a brief description of the five essential game rules. You find more about these rules in more detail, along with some tips and strategic considerations, by clicking of the linked words.
+
 ### 1. The movement of a [[piece]]
 
 These are the same and have the same moves as known in orthodox chess: 
 > Pawn (__P__), Rook (__R__), Knight (__N__), Bishop (__B__), Queen (__Q__) and King (__K__).
 
 ### 2. Forming a [[union]]
+> In Paco Sako pieces cannot be "taken" and removed from the board, but instead players form unions with the pieces of the opposite player. Pieces are able to form unions with any type of piece of the opposite player.
 
 ### 3. Moving a [[union]]
+> Once a union is formed, both players are allowed to move it, regardless of who initially the union. Each player is only able to move the union based on the rules of movement of their own piece in the union.
 
 ### 4. Taking over a [[union]]
+Players cannot just [[take their piece out of a union|union]]. A piece must be freed by one of their own pieces, which then *"takes over"* its place in the union. The piece that has been released is now free to move to another open square, according to the rules of movement.
 
 ### 5. The [[chain]]
+Once a piece is [[freed from a union|union]], it can either move to a free square, or form a new union with another piece of the opposite player. If that new piece is already a union, then you create a chain where another piece is freed to move out of the union. This chain movement takes place with one [[turn|move]], and can continue until a freed lands on an open square, or forms a union with a free standing piece of the other player. 
 
 # Wording in Paco Ŝako aka Glossary
 
@@ -45,9 +51,15 @@ These are the same and have the same moves as known in orthodox chess:
 > You can find many puzzles in the official Paco Sako puzzle book, the Paco Sako discord and on the different Paco Sako social media sites. 
 
 ### [[Ray, The|opening - ray]] (opening) 
+
 ### [[Regina, Derks Regina, The|opening - derks regina]] (opening)
+
 ### [[release|unit]] (a [[piece]] from a unit) 
+
 ### [[Swedish Knights, The|opening - swedish knights]] (opening)
+
+### [[turn|move]]
+
 ### [[Turtle, The|opening - turtle]] (opening)
 
 ### [[Unit]]
