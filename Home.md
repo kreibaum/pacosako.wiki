@@ -16,11 +16,6 @@ These are the same and have the same moves as known in orthodox chess:
 
 ### 5. The [[chain]]
 
-
-> **The [[rabbit]]:**
-> A pawn promotion through a loop that moves a pawn over 3 lines, is sometimes called *a rabbit*. 
-
-
 # Wording in Paco Ŝako aka Glossary
 
 ### (Forced) Paco white in xx moves
