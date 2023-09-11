@@ -6,8 +6,8 @@ Here we not only document the software running [PacoPlay](https://pacoplay.com) 
 
 ### (Forced) Paco white in xx moves
 Means that it is a (save) win for white in xx moves. There could be more than one option.
-> **Puzzles**
-> Because of loops with 10+ steps it is sometimes verry hard to find the solution even for 1 move, so that a check mate get missed sometimes in games. Also a forced check mate over more than 2 moves is very rar and hard to find for beginners.* 
+> *Puzzles*
+> Because of loops with 10+ steps it is sometimes verry hard to find the solution even for 1 move, so that a check mate get missed sometimes in games. Also a forced check mate over more than 2 moves is very rar and hard to find for beginners.
 
 ### Piece, Pieces, Unit, Units
 
@@ -38,15 +38,15 @@ You might also unite with the king on the home row which then ends the game befo
 
 Please Explain!
 
-## [[The Derks Regina|opening - derks regina]]:
+### [[The Derks Regina|opening - derks regina]]:
 
 Please Explain!
 
-## [[The Swedish knights|opening - swedish knights]]:
+### [[The Swedish knights|opening - swedish knights]]:
 
 Please Explain!
 
-## [[The (queen/double) origami horse|opening - origami horse]]:
+### [[The (queen/double) origami horse|opening - origami horse]]:
 
 ![IMG_20230909_085031](https://github.com/kreibaum/pacosako/assets/48726499/4f978b12-912e-4ba2-9871-79ef8224954e)
 
