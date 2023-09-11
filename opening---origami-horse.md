@@ -14,12 +14,12 @@ The origami horse allways starts with moving the knight two times:
 The normal origami horse allways starts with moving the knight two times:
 > __Ng1-f3-g5__
 
-After that normaly the king pawn and the bishop and/or queen went out:
+Now the king pawn and the bishop and/or queen went out:
 > __Pe2-e4__
 > __Bf1-b5__ (for a check & pinning the knight) 
 > __Qd1-f3__ (+attack f3-f6) 
 
-Now you can move the queen pawn out to get the other bishop and the other knight out, to bring them in game and/or  castle to queen side. 
+After that you can move the queen pawn out __Pd2-e3/e4__ to get the other bishop __Bc1-xx__ and the other knight __Nb1-c3__ out, to bring them in game and open the option for a castle to queen side. 
 
 ### The origami horse VS the [[Rai|opening - rai]]:
 ![IMG_20230909_091149](https://github.com/kreibaum/pacosako/assets/48726499/ed45beb4-0e46-485f-94ce-ec768e4281a5)
