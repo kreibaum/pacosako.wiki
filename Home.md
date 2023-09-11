@@ -19,6 +19,9 @@ These are the same and have the same moves as known in orthodox chess:
 # Wording in Paco Ŝako aka Glossary
 
 ### [[Bass, The|opening - bass]] (opening)
+
+### [[chain]]
+
 ### [[Derks Regina, The|opening - derks regina]] (opening)
 
 ### [[Opening]]s
