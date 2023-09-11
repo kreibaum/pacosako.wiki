@@ -2,23 +2,18 @@
 
 Here we not only document the software running [PacoPlay](https://pacoplay.com) but also the game itself.
 
-# Wording in Paco Ŝako aka Glossary
+## The five game rules
+1. The movement of a [[piece]]
+These are the same and have the same moves as known in orthodox chess: 
+> Pawn (__P__), Rook (__R__), Knight (__N__), Bishop (__B__), Queen (__Q__) and King (__K__).
 
-### (Forced) Paco white in xx moves
-Means that it is a (save) win for white in xx moves. There could be more than one option.
-> **[[Puzzles]]**
-> Because of loops with 10+ steps it is sometimes verry hard to find the solution even for 1 move, so that a check mate get missed sometimes in games. Also a forced check mate over more than 2 moves is very rar and hard to find for beginners.
+2. Forming a [[union]]
 
-### Piece, Pieces, Unit, Units
+3. Moving a [[union]]
 
-These are the same as in orthodox chess. I.e. Pawn, Rook, Knight, Bishop, Queen, King.
+4. Taking over a [[union]]
 
-There are no Fairy pieces in Paco Ŝako.
-
-### Union, Dancing Pair, Hugging Pair
-
-Two pieces that are united.
-> **Related concepts:** Create an Union, Release from a Union, Loop / Chain / String(?)
+5. The [[chain]]
 
 ### Promotion Rules
 
@@ -31,6 +26,14 @@ You might also unite with the king on the home row which then ends the game befo
 
 > **The [[rabbit]]:**
 > A pawn promotion through a loop that moves a pawn over 3 lines, is sometimes called *a rabbit*. 
+
+
+# Wording in Paco Ŝako aka Glossary
+
+### (Forced) Paco white in xx moves
+Means that it is a (save) win for white in xx moves. There could be more than one option.
+> **[[Puzzles]]**
+> Because of loops with 10+ steps it is sometimes verry hard to find the solution even for 1 move, so that a check mate get missed sometimes in games. Also a forced check mate over more than 2 moves is very rar and hard to find for beginners.
 
 ## [[Opening]]s
 
