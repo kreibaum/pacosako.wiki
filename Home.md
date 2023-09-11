@@ -11,16 +11,16 @@ These are the same and have the same moves as known in orthodox chess:
 > Pawn (__P__), Rook (__R__), Knight (__N__), Bishop (__B__), Queen (__Q__) and King (__K__).
 
 ### 2. Forming a [[union]]
-> In Paco Sako pieces cannot be "taken" and removed from the board, but instead players form unions with the pieces of the opposite player. Pieces are able to form unions with any type of piece of the opposite player.
+In Paco Sako pieces cannot be "taken" and removed from the board, but instead players form unions with the pieces of the opposite player. Pieces are able to form unions with any type of piece of the opposite player.
 
 ### 3. Moving a [[union]]
-> Once a union is formed, both players are allowed to move it, regardless of who initially the union. Each player is only able to move the union based on the rules of movement of their own piece in the union.
+Once a union is formed, both players are allowed to move it, regardless of who initially the union. Each player is only able to move the union based on the rules of movement of their own piece in the union.
 
 ### 4. Taking over a [[union]]
 Players cannot just [[take their piece out of a union|union]]. A piece must be freed by one of their own pieces, which then *"takes over"* its place in the union. The piece that has been released is now free to move to another open square, according to the rules of movement.
 
 ### 5. The [[chain]]
-Once a piece is [[freed from a union|union]], it can either move to a free square, or form a new union with another piece of the opposite player. If that new piece is already a union, then you create a chain where another piece is freed to move out of the union. This chain movement takes place with one [[turn|move]], and can continue until a freed lands on an open square, or forms a union with a free standing piece of the other player. 
+Once a piece is [[freed from a union|union]], it can either move to a free square, or form a new union with another piece of the opposite player. If that new piece is already a union, then you create a chain where another piece is freed to move out of the union. This chain movement with many [[*steps*|move]] takes place with one [[turn|move]], and can continue until a freed lands on an open square, or forms a union with a free standing piece of the other player. 
 
 # Wording in Paco Ŝako aka Glossary
 
@@ -57,6 +57,8 @@ Once a piece is [[freed from a union|union]], it can either move to a free squar
 ### [[release|unit]] (a [[piece]] from a unit) 
 
 ### [[Swedish Knights, The|opening - swedish knights]] (opening)
+
+### [[steps|move]] of a [[chain]]
 
 ### [[turn|move]]
 
