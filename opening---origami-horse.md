@@ -21,7 +21,7 @@ After that normaly the king pawn and the bishop and/or queen went out:
 
 > Qd1-f3 (+attack f3-f6) 
 
-### [[The origami horse VS the Rai|opening - origami horse]]:
+### The origami horse VS the [[Rai|opening - rai]]:
 ![IMG_20230909_091149](https://github.com/kreibaum/pacosako/assets/48726499/ed45beb4-0e46-485f-94ce-ec768e4281a5)
 
 Against the Rai, the knight steps to e5  to block the rook and attack the middel. 
