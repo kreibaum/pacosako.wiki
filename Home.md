@@ -42,7 +42,8 @@ These are the same and have the same moves as known in orthodox chess:
 > You can find many puzzles in the official Paco Sako puzzle book, the Paco Sako discord and on the different Paco Sako social media sites. 
 
 ### [[Ray, The|opening - ray]] (opening) 
-### [[Derks Regina, The|opening - derks regina]] (opening)
+### [[Regina, Derks Regina, The|opening - derks regina]] (opening)
+### [[release|unit]] (a [[piece]] from a unit) 
 ### [[Swedish Knights, The|opening - swedish knights]] (opening)
 ### [[Turtle, The|opening - turtle]] (opening)
 
