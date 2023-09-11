@@ -6,7 +6,7 @@ Here we not only document the software running [PacoPlay](https://pacoplay.com) 
 ### 1. The movement of a [[piece]]
 
 These are the same and have the same moves as known in orthodox chess: 
-> [[Pawn (__P__)|piece\Pawn (P)]], Rook (__R__), Knight (__N__), Bishop (__B__), Queen (__Q__) and King (__K__).
+> Pawn (__P__), Rook (__R__), Knight (__N__), Bishop (__B__), Queen (__Q__) and King (__K__).
 
 ### 2. Forming a [[union]]
 
