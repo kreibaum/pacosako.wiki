@@ -1,11 +1,16 @@
 # The Origami Horse
-
-The opening is called after the German Paco Sako Player *Thomas Klöck* also known as *Der OrigamiMann*.
+The opening is called after the German Paco Sako Player **Thomas Klöck** also known as *Der OrigamiMann*.
 
 It is similar to the AI opening from HGM, which often starts with the knights, too. 
 
 ## Variations of the Origami Horse
+The origami horse allways starts with moving the knight two times:
+> **Kg1-f3-g5**
+> or 
+> **Kb1-c3-b5** (queen side) 
 
+### The Origami Horse
+![IMG_20230909_085031](https://github.com/kreibaum/pacosako/assets/48726499/4f978b12-912e-4ba2-9871-79ef8224954e)
 The normal origami horse allways starts with moving the knight two times:
 > Kg1-f3-g5
 
