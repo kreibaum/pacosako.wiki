@@ -22,6 +22,9 @@ Players cannot just [[take their piece out of a union|union]]. A piece must be f
 ### 5. The [[chain]]
 Once a piece is [[freed from a union|union]], it can either move to a free square, or form a new union with another piece of the opposite player. If that new piece is already a union, then you create a chain where another piece is freed to move out of the union. This chain movement with many [[*steps*|move]] takes place with one [[turn|move]], and can continue until a freed lands on an open square, or forms a union with a free standing piece of the other player. 
 
+# [[Paco Sako Variants]]
+> Beside the normal rules, there are some variants with other or extended rules. 
+
 # Wording in Paco Ŝako aka Glossary
 
 ### [[Bass, The|opening - bass]] (opening)
