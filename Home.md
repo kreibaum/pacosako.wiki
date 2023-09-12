@@ -28,7 +28,7 @@ Once a piece is [[freed from a union|union]], it can either move to a free squar
 - No move back
 - PS 960
 - EMPOWER TO THE KING
-> King's escape loop, King's winning loop, King's dance, King's last dance
+-- King's Dance (HGM AI)
 
 # Wording in Paco Ŝako aka Glossary
 
