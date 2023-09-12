@@ -2,9 +2,10 @@
 
 Here we not only document the software running [PacoPlay](https://pacoplay.com) but also the game itself.
 
-## The five game rules [^1]
+## The five game rules
+> Below is a brief description of the five essential game rules. You find more about these rules in more detail, along with some tips and strategic considerations, by clicking of the linked words [^1].
+
 [^1]: From Paco Sako Gamerules Book (c) 2018
-> Below is a brief description of the five essential game rules. You find more about these rules in more detail, along with some tips and strategic considerations, by clicking of the linked words.
 
 ### 1. The movement of a [[piece]]
 
