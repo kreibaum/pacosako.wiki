@@ -29,6 +29,6 @@ Note:  *This rule is active if you play against the HGM AI*
 If the king can start a loop, that will "capture" the other king, its a win.
 > *This will make the game more interesting, because a potential winning move can still be a loose. AND it will give the endgame with only the two kings unpaired a(nother) way to win it.*
 
-### Last dance
+### King's last dance
 This rule allows you to give up by makeing a unit from your king with an unit of the other player (without moving out). 
 > *Sometimes a frustrating end can be better than a frustrating without end. And it feels better to make the decision for a loose on your own, instead of making a silly move when there is no way out.*
