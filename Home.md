@@ -30,12 +30,18 @@ Once a piece is [[freed from a union|union]], it can either move to a free squar
 
 ### [[chain/loop/string|chain]] 
 
+### Castling / to castle ([[King|unit]] move rule)
+
 ### [[Cover|union]] (Union rule) 
 > covering a free piece so it can't be made into a union
 
 ### [[Derks Regina, The|opening - regina]] (opening)
 
+### [[Draw]] through repetition/all pieces are unions
+
 ### En passant ([[Pawn|unit]] move rule) 
+
+### [[Notation]]
 
 ### [[Opening]]s
 > Following words are all mean different openings. Please klick on the names for more information about them:
