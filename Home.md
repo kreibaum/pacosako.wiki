@@ -28,14 +28,14 @@ Once a piece is [[freed from a union|union]], it can either move to a free squar
 
 ### [[chain]]
 
-### [[Derks Regina, The|opening - derks regina]] (opening)
+### [[Derks Regina, The|opening - regina]] (opening)
 
 ### [[Opening]]s
 > Following words are all mean different openings. Please klick on the names for more information about them:
 - [[Bass, The|opening - bass]]
-- [[Derks Regina, The|opening - derks regina]]
 - [[Origami Horse, The|opening - origami horse]]
 - [[Ray, The|opening - ray]]
+- [[Regina, Derks Regina, The|opening - regina]]
 - [[Swedish Knights, The|opening - swedish knights]]
 - [[Turtle, The|opening - turtle]]
 
@@ -52,9 +52,11 @@ Once a piece is [[freed from a union|union]], it can either move to a free squar
 
 ### [[Ray, The|opening - ray]] (opening) 
 
-### [[Regina, Derks Regina, The|opening - derks regina]] (opening)
+### [[Regina, Derks Regina, The|opening - regina]] (opening)
 
 ### [[release|unit]] (a [[piece]] from a unit) 
+
+### [[Šako / Sako|Sako]] (= Check) 
 
 ### [[Swedish Knights, The|opening - swedish knights]] (opening)
 
