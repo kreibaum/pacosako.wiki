@@ -1,6 +1,6 @@
-# Derks Regina
+# The Regina
 
-Called after the Paco Sako Player *Derk Dekker* from Netherland. 
+The Regina or somtimes called Derk's Regina, is named after the Paco Sako Player *Derk Dekker* from Netherland. 
 
 **Examples for the opening**
 
