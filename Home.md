@@ -20,7 +20,7 @@ Once a union is formed, both players are allowed to move it, regardless of who i
 Players cannot just [[take their piece out of a union|union]]. A piece must be freed by one of their own pieces, which then *"takes over"* its place in the union. The piece that has been released is now free to move to another open square, according to the rules of movement.
 
 ### 5. The [[chain]]
-Once a piece is [[freed from a union|union]], it can either move to a free square, or form a new union with another piece of the opposite player. If that new piece is already a union, then you create a chain where another piece is freed to move out of the union. This chain movement with many [[*steps*|move]] takes place with one [[turn|move]], and can continue until a freed lands on an open square, or forms a union with a free standing piece of the other player. 
+Once a piece is [[freed from a union|union]], it can either move to a free square, or form a new union with another piece of the opposite player. If that new piece is already a union, then you create a chain where another piece is freed to move out of the union. This chain movement with many [[steps|move]] takes place in one [[turn|move]], and can continue until a freed lands on an open square, or forms a union with a free standing piece of the other player. 
 
 # [[Paco Sako Variants]]
 > Beside the normal rules, there are some variants with other or extended rules. 
@@ -34,13 +34,13 @@ Once a piece is [[freed from a union|union]], it can either move to a free squar
 
 ### [[Bass, The|opening - bass]] (opening)
 
-### Blocking ([[union]] tactic) 
+### [[Block, to|move]] ([[union]] tactic) 
 
 ### [[chain/loop/string|chain]] 
 
 ### Castling / to castle ([[King|unit]] move rule)
 
-### [[Cover]] ([[union]] tactic) 
+### [[Cover, to|move]] ([[union]] tactic) 
 > covering a free piece so it can't be made into a union
 
 ### [[Derks Regina, The|opening - regina]] (opening)
@@ -50,12 +50,12 @@ Once a piece is [[freed from a union|union]], it can either move to a free squar
 [[Dutch defense]] (opening) 
 > Opening used against [[The Rai|opening - Rai]]
 
-### En passant ([[Pawn|unit]] move rule) 
+### En passant ([[Pawn|unit]] [[move]] rule) 
 
 ### [[Imprisonment/Long Dance|imprisonment]] ([[Knight|union]] tactical move)
 > Mostly its a tactical [[Knight|unit]] move to *take a long dance with the queen*. The opposite player cannot use its unit, until its *freed*.
 
-### Long Dance ([[Imprisonment|imprisonment]], [[Knight|union]] tactical move)
+### Long Dance ([[Imprisonment|imprisonment]], [[Knight|union]] tactical [[move]] of a [[union]])
 > Mostly its a tactical [[Knight|unit]] move to *take a long dance with the queen*. The opposite player cannot use its unit, until its *freed*.
 
 ### [[Notation]]
@@ -71,12 +71,12 @@ Once a piece is [[freed from a union|union]], it can either move to a free squar
 
 ### [[Origami Horse, The|opening - origami horse]] (opening)
 
-### [[Paco / Forced Paco|Paco]] (white in xx moves) 
-> **Paco = Peace**, in normal Chess = *Check Mate*. Means that it is a (save) win for white in xx moves. There could be more than one option.
+### [[Paco / Forced Paco|Paco]] = Check mate
+> **Paco = Peace**, in normal Chess = *Check Mate*. A forced Paco means, that it is a save win for white/black in xx moves. There could be more than one option to win (through a [[chain]]) .
 
-### [[Piece]]
+### [[Piece, The|piece]]
 
-### Promoting ([[Pawn|unit]] move rule) 
+### Promoting ([[Pawn|unit]] [[move]] rule) 
 
 ### [[Puzzle]]
 > Because of loops with 10+ steps it is sometimes verry hard to find the solution even for 1 move, so that a check mate get missed sometimes in games. Also a forced check mate over more than 2 moves is very rar and hard to find for beginners.
@@ -86,16 +86,16 @@ Once a piece is [[freed from a union|union]], it can either move to a free squar
 
 ### [[Regina, Derks Regina, The|opening - regina]] (opening)
 
-### Release (*free* a [[piece]] from a [[unit]]) 
+### Release, to (*free* a [[piece]] from a [[unit]]) 
 
 ### [[Šako / Sako|Sako]] (= Check) 
 
 ### [[Swedish Knights, The|opening - swedish knights]] (opening)
 
-### [[steps|move]] (part of a [[chain/union]]
+### [[Step|move]] (a move in a [[chain|union]]) 
 
-### [[turn|move]] move a [[unit]]/[[union]]
+### [[Turn|move]] move a [[unit]]/[[union]]
 
 ### [[Turtle, The|opening - turtle]] (opening)
 
-### [[Unit]]
+### [[Unit, The]]
