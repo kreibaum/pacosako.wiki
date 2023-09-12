@@ -39,6 +39,9 @@ Once a piece is [[freed from a union|union]], it can either move to a free squar
 
 ### [[Draw]] through repetition/all pieces are unions
 
+[[Dutch defense]] (opening) 
+> Opening used against [[The Rai|opening - Rai]]
+
 ### En passant ([[Pawn|unit]] move rule) 
 
 ### [[Imprisonment/Long Dance|imprisonment]] ([[Knight|union]] tactical move)
