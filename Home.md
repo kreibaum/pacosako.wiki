@@ -47,7 +47,7 @@ Once a piece is [[freed from a union|union]], it can either move to a free squar
 
 ### [[Draw]] through repetition/all pieces are unions
 
-[[Dutch defense]] (opening) 
+### [[Dutch defense]] (opening) 
 > Opening used against [[The Rai|opening - Rai]]
 
 ### En passant ([[Pawn|unit]] [[move]] rule) 
@@ -63,6 +63,7 @@ Once a piece is [[freed from a union|union]], it can either move to a free squar
 ### [[Opening]]s
 > Following words are all mean different openings. Please klick on the names for more information about them:
 - [[Bass, The|opening - bass]]
+- [[Dutch Defence|opening - dutch defence]]
 - [[Origami Horse, The|opening - origami horse]]
 - [[Ray, The|opening - ray]]
 - [[Regina, Derks Regina, The|opening - regina]]
