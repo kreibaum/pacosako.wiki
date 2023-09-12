@@ -49,7 +49,7 @@ Once a piece is [[freed from a union|union]], it can either move to a free squar
 ### [[Origami Horse, The|opening - origami horse]] (opening)
 
 ### [[Paco / Forced Paco|Paco]] (white in xx moves) 
-> Means that it is a (save) win for white in xx moves. There could be more than one option.
+> **Paco = Peace**, in normal Chess = *Check Mate*. Means that it is a (save) win for white in xx moves. There could be more than one option.
 
 ### [[Piece]]
 
