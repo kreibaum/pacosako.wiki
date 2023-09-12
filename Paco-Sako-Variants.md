@@ -17,7 +17,7 @@ In that version you cannot undo a move 1:1 , like pawn forward, pawn backward. S
 
 ### King's escape loop
 This rule allows you, to went your king in a danceing unit, if you can move him through a loop out of it, at the end of the loop.
-> *This rule could give you some more options to move away the king, and make it harder to gat a paco. *
+> *This rule could give you some more options to move away the king, and make it harder to gat a paco.*
 
 ### King's dance
 The King can unite with the other players King to win the game.
@@ -29,6 +29,6 @@ Note:  *This rule is active if you play against the HGM AI*
 If the king can start a loop, that will "capture" the other king, its a win.
 > *This will make the game more interesting, because a potential winning move can still be a loose. AND it will give the endgame with only the two kings unpaired a(nother) way to win it.*
 
-### Taking the last dance
+### Last dance
 This rule allows you to give up by makeing a unit from your king with an unit of the other player (without moving out). 
-> *Sometimes a frustrating end can be better than a frustrating without end. And it feels better to make the decision for a loose on your own, instead of making a silly move when there is no way out. *
+> *Sometimes a frustrating end can be better than a frustrating without end. And it feels better to make the decision for a loose on your own, instead of making a silly move when there is no way out.*
