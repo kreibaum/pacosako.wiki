@@ -24,6 +24,11 @@ Once a piece is [[freed from a union|union]], it can either move to a free squar
 
 # [[Paco Sako Variants]]
 > Beside the normal rules, there are some variants with other or extended rules. 
+- 3-fold repetition is a draw (pacoplay.com) 
+- No move back
+- PS 960
+- EMPOWER TO THE KING
+> King's escape loop, King's winning loop, King's dance, King's last dance
 
 # Wording in Paco Ŝako aka Glossary
 
