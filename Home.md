@@ -26,13 +26,13 @@ Once a piece is [[freed from a union|union]], it can either move to a free squar
 
 ### [[Bass, The|opening - bass]] (opening)
 
-### [[Blocking|union]]
+### Blocking ([[union]] tactic) 
 
 ### [[chain/loop/string|chain]] 
 
 ### Castling / to castle ([[King|unit]] move rule)
 
-### [[Cover|union]] (Union rule) 
+### [[Cover]] ([[union]] tactic) 
 > covering a free piece so it can't be made into a union
 
 ### [[Derks Regina, The|opening - regina]] (opening)
@@ -75,15 +75,15 @@ Once a piece is [[freed from a union|union]], it can either move to a free squar
 
 ### [[Regina, Derks Regina, The|opening - regina]] (opening)
 
-### [[release|unit]] (a [[piece]] from a unit) 
+### Release (*free* a [[piece]] from a [[unit]]) 
 
 ### [[Šako / Sako|Sako]] (= Check) 
 
 ### [[Swedish Knights, The|opening - swedish knights]] (opening)
 
-### [[steps|move]] of a [[chain]]
+### [[steps|move]] (part of a [[chain/union]]
 
-### [[turn|move]]
+### [[turn|move]] move a [[unit]]/[[union]]
 
 ### [[Turtle, The|opening - turtle]] (opening)
 
