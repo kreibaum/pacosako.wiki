@@ -26,9 +26,16 @@ Once a piece is [[freed from a union|union]], it can either move to a free squar
 
 ### [[Bass, The|opening - bass]] (opening)
 
-### [[chain]]
+### [[Blocking|union]]
+
+### [[chain/loop/string|chain]] 
+
+### [[Cover|union]] (Union rule) 
+> covering a free piece so it can't be made into a union
 
 ### [[Derks Regina, The|opening - regina]] (opening)
+
+### En passant ([[Pawn|unit]] move rule) 
 
 ### [[Opening]]s
 > Following words are all mean different openings. Please klick on the names for more information about them:
@@ -45,6 +52,8 @@ Once a piece is [[freed from a union|union]], it can either move to a free squar
 > Means that it is a (save) win for white in xx moves. There could be more than one option.
 
 ### [[Piece]]
+
+### Promoting ([[Pawn|unit]] move rule) 
 
 ### [[Puzzle]]
 > Because of loops with 10+ steps it is sometimes verry hard to find the solution even for 1 move, so that a check mate get missed sometimes in games. Also a forced check mate over more than 2 moves is very rar and hard to find for beginners.
