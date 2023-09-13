@@ -10,8 +10,8 @@ The origami horse allways starts with moving the knight two times:
 > __Nb1-c3-b5__ (queen side) 
 
 ### The Origami Horse
-![IMG_20230909_085031](https://github.com/kreibaum/pacosako/assets/48726499/4f978b12-912e-4ba2-9871-79ef8224954e)
-The normal origami horse allways starts with moving the knight two times:
+![Opening_OrigamiHorse](https://github.com/kreibaum/pacosako/assets/144503515/381d1f8e-a91e-469f-9c59-2596685b1275)
+The normal origami horse always starts with moving the knight two times:
 > __Ng1-f3-g5__
 
 Now the king pawn and the bishop and/or queen went out:
@@ -27,7 +27,10 @@ After that you can move the queen pawn out __Pd2-e3/e4__ to get the other bishop
 Against the Rai, the knight steps to e5  to block the rook and attack the middle. 
 
 ### The Origami Horse - queen side
-
+![Opening_OrigamiHorse_QueenSide](https://github.com/kreibaum/pacosako/assets/144503515/5bf6e4b9-61b0-48bf-820b-2a3a3c374af9)
 The queen side Origami Horse starts with
 
 > __Nb1-c3-b5__ (queen side) 
+
+### The Origami Horses - Double Origami Horse
+![Opening_DoubleOrigamiHorse](https://github.com/kreibaum/pacosako/assets/144503515/7fa193e7-3cd2-4544-84be-e1ee911242ad)
