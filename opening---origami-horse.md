@@ -40,3 +40,8 @@ The Bc4 and Ng5 (Bc4-f7 for a check ; Ng5-e6 prevent castle and attack c7 for ot
 ![Opening_OrigamiHorse_against_TheRayJPG](https://github.com/kreibaum/pacosako/assets/144503515/a89aa303-e7b5-4331-bb20-ebeb7ad6c7be)
 
 Against the Rai, the knight steps to e5  to block the rook and attack the middle. 
+
+First example(s) for a win with the origami horse against the rai opening. 
+https://pacoplay.com/game/13923
+https://pacoplay.com/game/13926
+https://pacoplay.com/editor?fen=r1bq1rk1/pppp1ppp/5N2/8/1b1Pd2P/3sR1P1/PPPtPPB1/R3K3%20w%200%20AHah%20-%20- (Missed paco in game 13929)
