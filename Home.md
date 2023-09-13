@@ -1,6 +1,13 @@
+![image](https://github.com/kreibaum/pacosako/assets/144503515/eec2df52-b51a-400e-b442-df900b3713cf)
+
 # Welcome to the pacosako wiki!
+> [[Paco Ŝako|Paco Sako]], (Esperanto) for „Peace Chess“, (ˈpa.t͡so ˈʃa.ko) is an abstract and strategic chess variant for two people from 2017 by [[Felix Albers]], which essentially uses the basic rules of chess and only slightly modifies them. Unlike chess, in Paco Ŝako no pieces are captured; instead, they are combined into [[union]]s, which are then drawn together by both players and can only be [[released]] again through new combinations.
+
+> Otherwise, like chess, the game is played with a complete set of 32 chess pieces on a normal game board. The aim of the game is to build a union with the opponent's king, with any of your own pieces.
+
 
 Here we not only document the software running [PacoPlay](https://pacoplay.com) but also the game itself.
+
 
 ## The five game rules
 > Below is a brief description of the five essential game rules. You find more about these rules in more detail, along with some tips and strategic considerations, by clicking of the linked words [^1].
