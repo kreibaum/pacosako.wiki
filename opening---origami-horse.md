@@ -24,11 +24,6 @@ Now the king pawn and the bishop and/or queen went out:
 
 After that you can move the queen pawn out __Pd2-e3/e4__ to get the other bishop __Bc1-xx__ and the other knight __Nb1-c3__ out, to bring them in game and open the option for a castle to queen side. 
 
-### The origami horse VS the [[Rai|opening - rai]]:
-![Opening_OrigamiHorse_against_TheRayJPG](https://github.com/kreibaum/pacosako/assets/144503515/a89aa303-e7b5-4331-bb20-ebeb7ad6c7be)
-
-Against the Rai, the knight steps to e5  to block the rook and attack the middle. 
-
 ### The Origami Horse - queen side
 ![Opening_OrigamiHorse_QueenSide](https://github.com/kreibaum/pacosako/assets/144503515/5bf6e4b9-61b0-48bf-820b-2a3a3c374af9)
 
@@ -41,4 +36,7 @@ The queen side Origami Horse starts with
 
 The Bf4 attacks the same fields as Nb5 (Nb5-b7/d6 for a check)
 The Bc4 and Ng5 (Bc4-f7 for a check ; Ng5-e6 prevent castle and attack c7 for other knight)
- 
+### The origami horse VS the [[Rai|opening - rai]]:
+![Opening_OrigamiHorse_against_TheRayJPG](https://github.com/kreibaum/pacosako/assets/144503515/a89aa303-e7b5-4331-bb20-ebeb7ad6c7be)
+
+Against the Rai, the knight steps to e5  to block the rook and attack the middle. 
