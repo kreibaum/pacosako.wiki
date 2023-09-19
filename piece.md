@@ -33,6 +33,10 @@ If you or the other player move your pawn to the last row (for white row 8, for 
 
 ## Knight (N) 
 
+### Long Dance (Imprisonment)
+> Knight tactical move of a [[union]]
+Mostly its a tactical Knight move to take a long dance with the queen. The opposite player cannot use its piece, until its *freed*.
+
 ## Rook (R) 
 
 ## Queen (Q) 
