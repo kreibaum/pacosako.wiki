@@ -107,4 +107,6 @@ Once a piece is [[freed from a union|union]], it can either move to a free squar
 
 ### [[Turtle, The|opening - turtle]] (opening)
 
+### [[Union, The|union]]
+
 ### Unit, The = a ([[piece]]) 
