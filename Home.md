@@ -106,9 +106,9 @@ Once a piece is [[freed from a union|union]], it can either move to a free squar
 
 ### [[Swedish Knights, The|opening - swedish knights]] (opening)
 
-### [[Step|move]] (a move in a [[chain|union]]) 
+### [[Step|move]] (a move in a [[chain]]) 
 
-### [[Turn|move]] move a [[unit]]/[[union]]
+### [[Turn, The|move]] = [[move]] a [[piece]] / [[union]] 
 
 ### [[Turtle, The|opening - turtle]] (opening)
 
