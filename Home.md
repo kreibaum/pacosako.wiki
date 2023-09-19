@@ -1,7 +1,7 @@
 ![image](https://github.com/kreibaum/pacosako/assets/144503515/eec2df52-b51a-400e-b442-df900b3713cf)
 
 # Welcome to the pacosako wiki!
-> [[Paco Ŝako|Paco Sako]], (Esperanto) for „Peace Chess“, (ˈpa.t͡so ˈʃa.ko) is an abstract and strategic chess variant for two people from 2017 by [[Felix Albers]], which essentially uses the basic rules of chess and only slightly modifies them. Unlike chess, in Paco Ŝako no pieces are captured; instead, they are combined into [[union]]s, which are then drawn together by both players and can only be [[released]] again through new combinations.
+> [[Paco Ŝako|Paco Sako]], (Esperanto) for „Peace Chess“, (ˈpa.t͡so ˈʃa.ko) is an abstract and strategic chess variant for two people from 2017 by [[Felix Albers]], which essentially uses the basic rules of chess and only slightly modifies them. Unlike chess, in Paco Ŝako no [[pieces|piece]] are captured; instead, they are combined into [[union]]s, which are then drawn together by both players and can only be [[released]] again through new combinations.
 
 > Otherwise, like chess, the game is played with a complete set of 32 chess pieces on a normal game board. The aim of the game is to build a union with the opponent's king, with any of your own pieces.
 
@@ -47,7 +47,7 @@ Once a piece is [[freed from a union|union]], it can either move to a free squar
 
 ### [[chain/loop/string|chain]] 
 
-### Castling / to castle ([[King|unit]] move rule)
+### Castling / to castle ([[King|piece]] move rule)
 
 ### [[Cover, to|move]] ([[union]] tactic) 
 > covering a free piece so it can't be made into a union
@@ -59,13 +59,13 @@ Once a piece is [[freed from a union|union]], it can either move to a free squar
 ### [[Dutch Defence|opening dutch defence]] (opening) 
 > Opening used against [[The Rai|opening - Rai]]
 
-### En passant ([[Pawn|unit]] [[move]] rule) 
+### En passant ([[Pawn|piece]] [[move]] rule) 
 
-### [[Imprisonment/Long Dance|imprisonment]] ([[Knight|union]] tactical move)
-> Mostly its a tactical [[Knight|unit]] move to *take a long dance with the queen*. The opposite player cannot use its unit, until its *freed*.
+### [[Imprisonment/Long Dance|imprisonment]] ([[Knight|piece]] tactical move)
+> Mostly its a tactical [[Knight|piece]] move to *take a long dance with the queen*. The opposite player cannot use its unit, until its *freed*.
 
-### Long Dance ([[Imprisonment|imprisonment]], [[Knight|union]] tactical [[move]] of a [[union]])
-> Mostly its a tactical [[Knight|unit]] move to *take a long dance with the queen*. The opposite player cannot use its unit, until its *freed*.
+### Long Dance ([[Imprisonment|imprisonment]], [[Knight|piece]] tactical [[move]] of a [[union]])
+> Mostly its a tactical [[Knight|piece]] move to *take a long dance with the queen*. The opposite player cannot use its piece, until its *freed* from the [[union]].
 
 ### [[Notation]]
 
@@ -86,7 +86,7 @@ Once a piece is [[freed from a union|union]], it can either move to a free squar
 
 ### [[Piece, The|piece]]
 
-### Promoting ([[Pawn|unit]] [[move]] rule) 
+### Promoting ([[Pawn|piece]] [[move]] rule) 
 
 ### [[Puzzle]]
 > Because of loops with 10+ steps it is sometimes verry hard to find the solution even for 1 move, so that a check mate get missed sometimes in games. Also a forced check mate over more than 2 moves is very rar and hard to find for beginners.
@@ -108,4 +108,4 @@ Once a piece is [[freed from a union|union]], it can either move to a free squar
 
 ### [[Turtle, The|opening - turtle]] (opening)
 
-### [[Unit, The]]
+### Unit, The = a ([[piece]]) 
