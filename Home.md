@@ -61,10 +61,9 @@ Once a piece is [[freed from a union|union]], it can either move to a free squar
 
 ### En passant ([[Pawn|piece]] [[move]] rule) 
 
-### [[Imprisonment/Long Dance|imprisonment]] ([[Knight|piece]] tactical move)
-> Mostly its a tactical [[Knight|piece]] move to *take a long dance with the queen*. The opposite player cannot use its unit, until its *freed*.
+### Imprisonment = [[Long Dance]] ([[Knight|piece]] tactical move)
 
-### Long Dance ([[Imprisonment|imprisonment]], [[Knight|piece]] tactical [[move]] of a [[union]])
+### [[Long Dance]] ([[Knight|piece]] tactical [[move]] of a [[union]])
 > Mostly its a tactical [[Knight|piece]] move to *take a long dance with the queen*. The opposite player cannot use its piece, until its *freed* from the [[union]].
 
 ### [[Notation]]
