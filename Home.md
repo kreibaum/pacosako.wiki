@@ -9,8 +9,8 @@ Here we not only document the software running [PacoPlay](https://pacoplay.com) 
 > Otherwise, like chess, the game is played with a complete set of 32 chess pieces on a normal game board. The aim of the game is to build a union with the opponent's king, with any of your own pieces.
 
 ## Play Paco Ŝako
-- [Discord](https://discord.gg/F2JBq95D) 
-In the discord you can talk to other Paco Sako player and play games with them online.
+- [Paco Sako Discord](https://discord.gg/F2JBq95D) 
+> In the discord you can talk to other Paco Sako player and play games with them online.
 
 ### Play Paco Sako online
 - [PacoPlay](https://pacoplay.com) 
