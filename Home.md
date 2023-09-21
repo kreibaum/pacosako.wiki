@@ -9,16 +9,18 @@ Here we not only document the software running [PacoPlay](https://pacoplay.com) 
 > Otherwise, like chess, the game is played with a complete set of 32 chess pieces on a normal game board. The aim of the game is to build a union with the opponent's king, with any of your own pieces.
 
 ## Play Paco Ŝako
+- [Discord](https://discord.gg/F2JBq95D) 
+In the discord you can talk to other Paco Sako player and play games with them online.
+
+### Play Paco Sako online
 - [PacoPlay](https://pacoplay.com) 
-> Play online against other players or play with the editor. 
+> Play online against other players or use the editor. 
 - [HGM AI](http://hgm.nubati.net/paco/)
 > Play online against the AI from HGM. 
 
 ### Find Pacoplayers & Clubs
 Find Pacoplayers and clubs where to play on [google maps](https://www.google.com/maps/d/edit?mid=1obwb0zlSgjc1d3mkwquCZkKZhvlDppA&usp=sharing)
-
-### Paco Sako Discord
-Add your information to the member's info channel in [Discord](https://discord.gg/F2JBq95D)
+> Add your information to the member's info channel in the Paco Sako [Discord](https://discord.gg/F2JBq95D), or find infos about other players and clubs there. 
 
 ## The five game rules
 > Below is a brief description of the five essential game rules. You find more about these rules in more detail, along with some tips and strategic considerations, by clicking of the linked words [^1].
