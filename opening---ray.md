@@ -1,10 +1,14 @@
 # The Ray Opening
-> This opening is from the Netherlands Paco Sako Player and *2022 World Cup Champion* **Raimund Fluijt**.
+> This opening is from the Netherlands Paco Sako Player and *2022 World Cup Champion* **Raimond Fluijt**.
 
 ## The Ray Opening Variants
-The Ray Opening is focused of bring the rook(s, the bishop and the queen) ASAP in Game. 
+The Ray Opening is focused of bring the rook(s) and the queen ASAP in Game. 
 
-> **Ph2-h4** + **Rh1-h3** and/or **Pa2-a4** + **Ra1-a3** (queen side/double Ray)
+> **Ph2-h4** + **Rh1-h3** (The Ray) 
+
+> + **Pd2-d4** + **Qd1-d3** (Double Ray)
+
+> + **Pa2-a4** + **Ra1-a3** (Tripple Ray)
 
 ### The Ray Opening
 ![Opening_Ray](https://github.com/kreibaum/pacosako/assets/144503515/88a029a0-784c-4605-a853-88c74be6409c)
