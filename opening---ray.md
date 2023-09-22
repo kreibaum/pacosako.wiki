@@ -11,6 +11,8 @@ The Ray Opening is focused of bring the rook(s) and the queen ASAP in Game.
 > **Pa2-a4** + **Ra1-a3** (The Tripple Ray)
 
 ### The Ray Opening
+![Opening_Ray](https://github.com/kreibaum/pacosako/assets/144503515/25ff2b67-8be0-4137-b1ba-e63aee3993bd)
+
 The standard Ray Opening starts with bringing the King-Rook in game:
 > **Ph2-h4** + **Rh1-h3** 
 
@@ -18,7 +20,7 @@ After this the queen Pawn goes forward to get the queenside Bishop (and/or the K
 > **Pd2-d4** + **Bc1-g7** and/or **Nb1-c3** and/or **Qd1-d3**
 
 If you move the Queen out before the bishop / knight, its called The Double Ray.
-![Opening_Ray](https://github.com/kreibaum/pacosako/assets/144503515/88a029a0-784c-4605-a853-88c74be6409c)
+![Opening_Ray_Queen_Knight_Bishop](https://github.com/kreibaum/pacosako/assets/144503515/88a029a0-784c-4605-a853-88c74be6409c)
 > *Example for The (double) Ray with Knight, Bishop and Queen*
 
 ### The Double Ray
