@@ -43,3 +43,10 @@ Mostly its a tactical Knight move to take a long dance with the queen. The oppos
 
 ## King (K) 
 
+### castle
+
+### The Running Man
+After the rules the king cannot create a union, so he has to run away if the player cannot create a union, break the chain or block a piece that gave a check. 
+But in Paco Sako, even after a long run, a single move can change the game, and the "running man" can win it. 
+Example:
+> https://www.pacoplay.com/game/14485
