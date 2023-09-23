@@ -1,16 +1,22 @@
-**King:** *Moves one square in any direction.*
+**King:**
+> *Moves one square in any direction.*
 
-**Queen:** *Moves any number of squares diagonally, horizontally, or vertically.*
+**Queen:**
+> *Moves any number of squares diagonally, horizontally, or vertically.*
 
-**Rook:** *Moves any number of squares horizontally or vertically.*
+**Rook:**
+> *Moves any number of squares horizontally or vertically.*
 
-**Bishop:** *Moves any number of squares diagonally.*
+**Bishop:**
+> *Moves any number of squares diagonally.*
 
-**Knight:** *Moves in an ‘L-shape,’ two squares in a straight direction, and then one square perpendicular to that.*
+**Knight:**
+> *Moves in an ‘L-shape,’ two squares in a straight direction, and then one square perpendicular to that.*
 
-**Pawn:** *Moves one square forward, but on its first move, it can move two squares forward. It captures diagonally one square forward.*
+**Pawn:**
+> *Moves one square forward, but on its first move, it can move two squares forward. It captures diagonally one square forward.*
 
-> How each chess piece is used in Paco Sako, even more in detail:
+How each chess piece is used in Paco Sako, even more in detail:
 
 ## Pawn (P) 
 ### Moving 
