@@ -17,13 +17,14 @@ After that, depending on the other players move, the queen comes out and/or the 
 
 > Qd1-d3
 
-> Nc3-e4/d5 (+ Ne4/d5-f6/d6)
+> Nc3-e4/d5
 
 > Bf4-e5
 
 ![Opening_TheBass](https://github.com/kreibaum/pacosako/assets/144503515/7a24bce6-a8d1-4a73-b027-81bbbe0d3272)
 > The Standard Bass Opening tries to make a guarded attack on the King ASAP, so the other player have to move him and cannot castle.
 
+> Nc3-e4/d5 (+ Ne4/d5-f6/d6)
 
 ![Opening_TheBass2](https://github.com/kreibaum/pacosako/assets/144503515/77504de2-cec0-4a8a-ac5a-4f64bef17e8d)
 > Example for an attack with the Bass Opening on the King. The Knight is guarded by the Bishop, The Bishop by the Pawn and the Pawn by the Queen.
