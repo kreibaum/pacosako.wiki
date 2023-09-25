@@ -7,14 +7,19 @@
 The Bass always starts with the queen Pawn and, queenside horse and bishop.
 > Pd2-d4 
 
-> Nb1-c3 (+ Nc3-e4/d5)
+> Nb1-c3
 
-> Bc1-f4 (+ Bf4-e5)
+> Bc1-f4
 
 ![Opening_Bassline](https://github.com/kreibaum/pacosako/assets/144503515/7de2d01d-3c2f-47ff-a61a-aaf051f5c78a)
 
 After that, depending on the other players move, the queen comes out and/or the Knight went forward to attack the king.
-> Ne4/d5-f6/d6
+
+> Qd1-d3
+
+> Nc3-e4/d5 (+ Ne4/d5-f6/d6)
+
+> Bf4-e5
 
 ![Opening_TheBass](https://github.com/kreibaum/pacosako/assets/144503515/7a24bce6-a8d1-4a73-b027-81bbbe0d3272)
 > The Standard Bass Opening tries to make a guarded attack on the King ASAP, so the other player have to move him and cannot castle.
