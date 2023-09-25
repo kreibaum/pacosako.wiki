@@ -11,7 +11,9 @@ The Bass always starts with the queen Pawn and, queenside horse and bishop.
 
 > Bc1-f4 (+ Bf4-e5)
 
-After that, depending on the other players move, the queen comes out and/the Knight went forward to attack the king.
+![Opening_Bassline](https://github.com/kreibaum/pacosako/assets/144503515/7de2d01d-3c2f-47ff-a61a-aaf051f5c78a)
+
+After that, depending on the other players move, the queen comes out and/or the Knight went forward to attack the king.
 > Ne4/d5-f6/d6
 
 ![Opening_TheBass](https://github.com/kreibaum/pacosako/assets/144503515/7a24bce6-a8d1-4a73-b027-81bbbe0d3272)
@@ -24,7 +26,6 @@ After that, depending on the other players move, the queen comes out and/the Kni
 
 
 ### The Bass Variations
-![Opening_Bassline](https://github.com/kreibaum/pacosako/assets/144503515/7de2d01d-3c2f-47ff-a61a-aaf051f5c78a)
 
 ![Opening_Bassline-2](https://github.com/kreibaum/pacosako/assets/144503515/be7e1473-1f38-4570-85f6-023a9db02de6)
 
