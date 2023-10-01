@@ -14,6 +14,16 @@ It mostly starts with the queen pawn, and pushes the knights and the queen out.
 
 > **Nb1-c3**
 
+> **Qd1-d3**
+
 > **Ng1-h3 & Nh3-f4**
 
-> **Qd1-d3 & Qd3-b5**
+After that the Knight on f4 gets mostly in a union with a pawn on d5. 
+
+> **Nf4-d5** (union with a pawn)
+
+Than the Queen or a Pawn gets out for a option to release the Knight on d5
+
+> **Qd3-b5** and/or **Pe2-e4**
+
+Than the Knight on c3 release the Knight on d5 to create a check. 
