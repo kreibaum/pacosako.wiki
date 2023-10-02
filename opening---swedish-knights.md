@@ -18,6 +18,10 @@ It mostly starts with the queen pawn, and pushes the knights and the queen out.
 
 > **Ng1-h3 & Nh3-f4**
 
+### The Swedish Knights
+
+![Opening_SwedishKnights](https://github.com/kreibaum/pacosako/assets/144503515/c0c633d1-5b46-4330-b34e-70b2c3726459)
+
 After that the Knight on f4 gets mostly in a union with a pawn on d5. 
 
 > **Nf4-d5** (union with a pawn)
@@ -27,3 +31,5 @@ Than the Queen or a Pawn gets out for a option to release the Knight on d5
 > **Qd3-b5** and/or **Pe2-e4**
 
 Than the Knight on c3 release the Knight on d5 to create a check. 
+
+### The Swedish Knights VS The Rai
