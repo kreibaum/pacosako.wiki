@@ -33,3 +33,5 @@ Than the Queen or a Pawn gets out for a option to release the Knight on d5
 Than the Knight on c3 release the Knight on d5 to create a check. 
 
 ### The Swedish Knights VS The Rai
+
+![Opening_SwedishKnights_VS_Rai](https://github.com/kreibaum/pacosako/assets/144503515/5f3ff6b1-4d61-4d09-bebb-da8c5495665f)
